@@ -1,11 +1,17 @@
 Welcome to the tydom_python wiki!
 
 # List of commands
+## `GET /configs/gateway/geoloc`
+This give geolocation information
+<br>
+Syntax of tydom response
+<br>
+`{"longitude": XXXX,"latitude": YYYY,"timezone": 60,"summerOffset": "ON"}`
 
 ## `GET /scenarios/file`
 This will return the scenarii that are stored in the Tydom.
 <br>
-Syntax of response
+Syntax of tydom response
 <br>
 `{"scn":[{"epAct":[{"devId":12,"epId":12,"state":[{"name":"position","value":"0"}]}],"id":15}]}`
 <br>
